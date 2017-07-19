@@ -12,3 +12,12 @@ After deploying the war file on tomcat, rest Apis can be accessed using any rest
 
 Create User
 ![POST](https://github.com/gauravsk89/gauravsk89-springboot-jersey-springdatajpa/blob/master/blob/POST.png?raw=true)
+
+Get All Users
+![Get All](https://github.com/gauravsk89/gauravsk89-springboot-jersey-springdatajpa/blob/master/blob/GET_ALL.png?raw=true)
+
+Update User
+![PUT](https://github.com/gauravsk89/gauravsk89-springboot-jersey-springdatajpa/blob/master/blob/PUT.png?raw=true)
+
+Delete User
+![DELETE](https://github.com/gauravsk89/gauravsk89-springboot-jersey-springdatajpa/blob/master/blob/DELETE.png?raw=true)
